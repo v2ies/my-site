@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me</title>
+</head>
+<body>
+
+  <header>
+    <h1>Norman S. Gonzales Jr.</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        I'm a Web Systems and Technologies student who enjoys building small desktop
+        and web tools. I like figuring out how things work under the hood, from the
+        browser down to the server and database.
+      </p>
+
+      <img src="photo.jpg" alt="Me working at my desk with two monitors set up">
+
+      <h2>What I like</h2>
+      <ul>
+        <li>Building web and desktop tools</li>
+        <li>Learning how networks and servers work</li>
+        <li>Playing around with UI design</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form>
+        <label for="name">Full name</label>
+        <input id="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+
+        <fieldset>
+          <legend>Preferred contact</legend>
+          <label><input type="radio" name="c" value="email"> Email</label>
+          <label><input type="radio" name="c" value="phone"> Phone</label>
+        </fieldset>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Norman S. Gonzales Jr.</p>
+  </footer>
+
+</body>
+</html>
